@@ -23,16 +23,16 @@ When I'm not coding, you'll find me underwater exploring the ocean depths 🌊
 ### 📱 Apps (iOS, iPadOS, macOS & tvOS)
 
 - 📱 [**MuseumAI**](https://www.arturocarreterocalvo.com/museumai-app)  
-  Discover museums and art using AI. Your personal guide to the world's cultural treasures. *(Deprecated.)*
+  Discover museums and art using AI. Your personal guide to the world's cultural treasures.
 
 - 🤿 [**ScubaPlan**](https://www.arturocarreterocalvo.com/scubaplan)  
-  Dive planner for recreational divers. Plan your dives safely with decompression calculations and dive logs. *(Deprecated.)*
+  Dive planner for recreational divers. Plan your dives safely with decompression calculations and dive logs.
 
 - 🤖 [**OpenClient**](https://www.arturocarreterocalvo.com/openclient-llm)  
   Native Apple client for LiteLLM, Ollama and any OpenAI-compatible server. Real-time streaming, image generation, voice support and multi-platform (iPhone, iPad and Mac).
 
 - 📢 [**Votice**](https://www.arturocarreterocalvo.com/votice)  
-  Complete solution to collect, manage and act on user feedback for your apps. Built for indie developers who care about their users. *(Deprecated.)*
+  Complete solution to collect, manage and act on user feedback for your apps. Built for indie developers who care about their users.
 
 ### 🛠️ Developer Tools
 
@@ -40,7 +40,7 @@ When I'm not coding, you'll find me underwater exploring the ocean depths 🌊
   AI-powered tool that generates meaningful commit messages automatically. Never write "fix stuff" again.
 
 - 🌍 [**Localizapp for Xcode**](https://www.arturocarreterocalvo.com/localizapp)
-  Powerful tool to manage localization for iOS projects. Makes working with multiple languages a breeze. *(Deprecated.)*
+  Powerful tool to manage localization for iOS projects. Makes working with multiple languages a breeze.
 
 - 🏠 [**Homelinks**](https://github.com/artcc/homelinks)  
   Modern self-hosted dashboard to organize Docker services with favorites, categories, search, backups and secure login.
@@ -49,10 +49,10 @@ When I'm not coding, you'll find me underwater exploring the ocean depths 🌊
   Minimal Electron desktop wrapper for Keychron Launcher with WebHID support to configure compatible keyboards over USB.
 
 - 🔍 [**MacScan**](https://github.com/artcc/macscan)  
-  macOS security scanner to detect vulnerabilities and misconfigurations. Keep your Mac secure. *(Deprecated.)*
+  macOS security scanner to detect vulnerabilities and misconfigurations. Keep your Mac secure.
 
 - 🔌 [**Votice SDK**](https://github.com/artcc/votice-sdk)
-  Native Swift SDK for user feedback, suggestion boards, and voting mechanisms. Clean UI, simple setup, HMAC authentication. *(Deprecated.)*
+  Native Swift SDK for user feedback, suggestion boards, and voting mechanisms. Clean UI, simple setup, HMAC authentication.
 
 ### 🎛️ Stream Deck Plugins & Profiles
 
