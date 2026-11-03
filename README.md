@@ -62,37 +62,40 @@ When I'm not coding, you'll find me underwater exploring the ocean depths 🌊
 - 📅 [**Calendar Control**](https://www.arturocarreterocalvo.com/calendar-control-stream-deck-plugin)  
   Nine Stream Deck actions for macOS Calendar: view events and your agenda, open meeting links, check availability, create events and reserve focus time. Includes Stream Deck+ dial support for Agenda and Reserve Time. Requires an Apple Silicon Mac with macOS 26+, Stream Deck 7.1+ and iCloud configured in Calendar.
 
-- 🦖 [**Commit Critters**](https://www.arturocarreterocalvo.com/commit-critters-stream-deck-plugin/)  
+- 📋 [**Clip Shelf**](https://www.arturocarreterocalvo.com/clip-shelf-stream-deck-plugin)<br>
+  Save text, rich text, images, links and file groups on Stream Deck keys. Press to save or copy a clip, or hold and release to replace it. Includes labels, slot locking and Ink or Paper themes. Stored locally on your Apple Silicon Mac, with no plugin account or backend.
+
+- 🦖 [**Commit Critters**](https://www.arturocarreterocalvo.com/commit-critters-stream-deck-plugin)  
   Raise a T. rex on Stream Deck with your local Git projects. Three eligible commits detected in one day earn a growth day, unlocking new stages and rewards. Read-only, with no streaks, account or telemetry.
 
-- 🐱 [**Focus Buddy**](https://www.arturocarreterocalvo.com/focus-buddy-stream-deck-plugin/)  
+- 🐱 [**Focus Buddy**](https://www.arturocarreterocalvo.com/focus-buddy-stream-deck-plugin)  
   Pomodoro companion for Stream Deck with four synchronized keys for your activity, companion, timer and progress. Choose Miso, Toby or Pipo, customize your focus rhythm and keep your data local. No account needed.
 
-- 📊 [**GitHub Contributions**](https://www.arturocarreterocalvo.com/github-contributions-stream-deck-plugin/)  
+- 📊 [**GitHub Contributions**](https://www.arturocarreterocalvo.com/github-contributions-stream-deck-plugin)  
   Stream Deck plugin with five contribution views, light and dark themes, and a full-year calendar across five keys. Refreshes every 30 minutes or with a key press.
 
-- ✉️ [**Mail Control**](https://www.arturocarreterocalvo.com/mail-control-stream-deck-plugin/)<br>
+- ✉️ [**Mail Control**](https://www.arturocarreterocalvo.com/mail-control-stream-deck-plugin)<br>
   Control Apple Mail from Stream Deck: check unread counts, open mailboxes, flag or file messages, and compose, reply or forward. Requires macOS 26+ and Stream Deck 7.1+.
 
-- 🎵 [**Music Control**](https://www.arturocarreterocalvo.com/music-control-stream-deck-plugin/)  
+- 🎵 [**Music Control**](https://www.arturocarreterocalvo.com/music-control-stream-deck-plugin)  
   Free, local Apple Music controls for Stream Deck on macOS Tahoe and later. View album artwork, control playback, mark favorites and adjust volume, with dial support on Stream Deck+.
 
 - 📝 [**Notes Control**](https://www.arturocarreterocalvo.com/notes-control-stream-deck-plugin)  
   Seven Stream Deck actions for Apple Notes: create notes, use templates, capture clipboard text, open notes and folders, search titles and browse recent notes. Includes Stream Deck+ dial support for Recent Notes. Requires an Apple Silicon Mac with macOS 26+ and Stream Deck 7.1+; no plugin backend or telemetry.
 
-- ✅ [**Reminders Control**](https://www.arturocarreterocalvo.com/reminders-control-stream-deck-plugin/)  
+- ✅ [**Reminders Control**](https://www.arturocarreterocalvo.com/reminders-control-stream-deck-plugin)  
   Four Stream Deck actions for Apple Reminders on macOS: count pending tasks, open the next reminder, create tasks from saved templates and jump to a list. No additional sign-in or telemetry; completing and editing tasks stay in Reminders.
 
-- 🌱 [**Repo Garden**](https://www.arturocarreterocalvo.com/repo-garden-stream-deck-plugin/)  
+- 🌱 [**Repo Garden**](https://www.arturocarreterocalvo.com/repo-garden-stream-deck-plugin)  
   Stream Deck plugin that turns local Git repositories into pixel plants showing changes, commits to push or pull, and conflicts. Press for Git details. Read-only, with no account or telemetry.
 
 - 🤖 [**Server Pets**](https://www.arturocarreterocalvo.com/server-pets-stream-deck-plugin)  
   Monitor Glances servers on Stream Deck with a Robot, Cyber Cat or Digital Slime. Set CPU, RAM and disk alert thresholds, tap for live metrics and hold to open your dashboard. Requires Glances API v4; no telemetry.
 
-- ☑️ [**Things Control**](https://www.arturocarreterocalvo.com/things-control-stream-deck-plugin/)  
+- ☑️ [**Things Control**](https://www.arturocarreterocalvo.com/things-control-stream-deck-plugin)  
   Eight Stream Deck actions for Things 3 on macOS: open destinations, capture ideas, create task and project templates, search, count pending tasks and manage visible or selected tasks. Uses local automation and Things links, with no analytics or external task-data service.
 
-- ⏱️ [**Time Ledger**](https://www.arturocarreterocalvo.com/time-ledger-stream-deck-plugin/)  
+- ⏱️ [**Time Ledger**](https://www.arturocarreterocalvo.com/time-ledger-stream-deck-plugin)  
   Local time tracker for Stream Deck. Switch activities with one press, review daily and weekly totals, edit sessions and export CSV reports. No account, telemetry or cloud service.
 
 - 🛡️ [**Time Machine Guardian**](https://www.arturocarreterocalvo.com/time-machine-guardian-stream-deck-plugin)  
