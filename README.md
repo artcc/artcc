@@ -136,6 +136,9 @@ When I'm not coding, you'll find me underwater exploring the ocean depths 🌊
 
 ### 🌐 Web
 
+- 🖥️ [**Custom DeskHub**](https://www.arturocarreterocalvo.com/custom-deskhub/) · [GitHub](https://github.com/artcc/custom-deskhub)
+  Open-source, self-hosted web panel for DeskHub. Display custom text, GitHub contributions and weather, preview messages on an LED grid and manage the device's display modes on your private network.
+
 - 💶 [**Personal Finance**](https://www.arturocarreterocalvo.com/personal-finance/) · [GitHub](https://github.com/artcc/personal-finance)
   Open-source, self-hosted monthly financial planner for income, commitments, accounts and investments. Plan your monthly finances and keep your data on your own server.
 
