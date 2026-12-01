@@ -1,16 +1,11 @@
-<h1 align="center">Hello, World! 👋</h1>
+# Hello, World! 👋
 
-<p align="center">
-  <img src="https://github.com/artcc/artcc.github.io/blob/main/assets/setup.jpeg" style="width:100%;max-width:1000px;" alt="Header image" />
-</p>
+![Header image](assets/setup.jpeg)
 
-<p align="center">
-  📍 Madrid, Spain | 👨🏻‍💻 Apple Software developer & more | 🚀 Building apps &amp; web · sharing the journey | 🤿 Scuba diver
-</p>
+📍 **Madrid, Spain** · 👨🏻‍💻 **Apple Software developer & more**\
+🚀 Building apps & web · sharing the journey · 🤿 Scuba diver
 
----
-
-> "Building apps · sharing the journey"
+> *"Building apps · sharing the journey"*
 
 ## About Me
 
@@ -22,16 +17,16 @@ When I'm not coding, you'll find me underwater exploring the ocean depths 🌊
 
 ### 📱 Apps (iOS, iPadOS, macOS & tvOS)
 
-- 📱 [**MuseumAI**](https://www.arturocarreterocalvo.com/museumai-app)  
+- 📱 [**MuseumAI**](https://www.arturocarreterocalvo.com/museumai-app)\
   Discover museums and art using AI. Your personal guide to the world's cultural treasures.
 
-- 🤿 [**ScubaPlan**](https://www.arturocarreterocalvo.com/scubaplan)  
+- 🤿 [**ScubaPlan**](https://www.arturocarreterocalvo.com/scubaplan)\
   Dive planner for recreational divers. Plan your dives safely with decompression calculations and dive logs.
 
-- 🤖 [**OpenClient**](https://www.arturocarreterocalvo.com/openclient-llm)  
+- 🤖 [**OpenClient**](https://www.arturocarreterocalvo.com/openclient-llm)\
   Native Apple client for LiteLLM, Ollama and any OpenAI-compatible server. Real-time streaming, image generation, voice support and multi-platform (iPhone, iPad and Mac).
 
-- 📢 [**Votice**](https://www.arturocarreterocalvo.com/votice)  
+- 📢 [**Votice**](https://www.arturocarreterocalvo.com/votice)\
   Complete solution to collect, manage and act on user feedback for your apps. Built for indie developers who care about their users.
 
 ### 🛠️ Developer Tools
@@ -39,7 +34,7 @@ When I'm not coding, you'll find me underwater exploring the ocean depths 🌊
 - 🤖 [**Auto Commit AI**](https://github.com/artcc/auto-commit-ai)  
   AI-powered tool that generates meaningful commit messages automatically. Never write "fix stuff" again.
 
-- 🌍 [**Localizapp for Xcode**](https://www.arturocarreterocalvo.com/localizapp)
+- 🌍 [**Localizapp for Xcode**](https://www.arturocarreterocalvo.com/localizapp)\
   Powerful tool to manage localization for iOS projects. Makes working with multiple languages a breeze.
 
 - 🏠 [**Homelinks**](https://github.com/artcc/homelinks)  
@@ -51,7 +46,7 @@ When I'm not coding, you'll find me underwater exploring the ocean depths 🌊
 - 🔍 [**MacScan**](https://github.com/artcc/macscan)  
   macOS security scanner to detect vulnerabilities and misconfigurations. Keep your Mac secure.
 
-- 🔌 [**Votice SDK**](https://github.com/artcc/votice-sdk)
+- 🔌 [**Votice SDK**](https://github.com/artcc/votice-sdk)\
   Native Swift SDK for user feedback, suggestion boards, and voting mechanisms. Clean UI, simple setup, HMAC authentication.
 
 ### 🎛️ Stream Deck Plugins & Profiles
@@ -62,7 +57,7 @@ When I'm not coding, you'll find me underwater exploring the ocean depths 🌊
 - 📅 [**Calendar Control**](https://www.arturocarreterocalvo.com/calendar-control-stream-deck-plugin)  
   Nine Stream Deck actions for macOS Calendar: view events and your agenda, open meeting links, check availability, create events and reserve focus time. Includes Stream Deck+ dial support for Agenda and Reserve Time. Requires an Apple Silicon Mac with macOS 26+, Stream Deck 7.1+ and iCloud configured in Calendar.
 
-- 📋 [**Clip Shelf**](https://www.arturocarreterocalvo.com/clip-shelf-stream-deck-plugin)<br>
+- 📋 [**Clip Shelf**](https://www.arturocarreterocalvo.com/clip-shelf-stream-deck-plugin)\
   Save text, rich text, images, links and file groups on Stream Deck keys. Press to save or copy a clip, or hold and release to replace it. Includes labels, slot locking and Ink or Paper themes. Stored locally on your Apple Silicon Mac, with no plugin account or backend.
 
 - 🦖 [**Commit Critters**](https://www.arturocarreterocalvo.com/commit-critters-stream-deck-plugin)  
@@ -74,7 +69,7 @@ When I'm not coding, you'll find me underwater exploring the ocean depths 🌊
 - 📊 [**GitHub Contributions**](https://www.arturocarreterocalvo.com/github-contributions-stream-deck-plugin)  
   Stream Deck plugin with five contribution views, light and dark themes, and a full-year calendar across five keys. Refreshes every 30 minutes or with a key press.
 
-- ✉️ [**Mail Control**](https://www.arturocarreterocalvo.com/mail-control-stream-deck-plugin)<br>
+- ✉️ [**Mail Control**](https://www.arturocarreterocalvo.com/mail-control-stream-deck-plugin)\
   Control Apple Mail from Stream Deck: check unread counts, open mailboxes, flag or file messages, and compose, reply or forward. Requires macOS 26+ and Stream Deck 7.1+.
 
 - 🎵 [**Music Control**](https://www.arturocarreterocalvo.com/music-control-stream-deck-plugin)  
@@ -106,12 +101,12 @@ When I'm not coding, you'll find me underwater exploring the ocean depths 🌊
 
 ### 🧪 POC
 
-- 🪪 **miDNI Verification POC** · [iOS app](https://github.com/artcc/miDNI-qr) · [Backend](https://github.com/artcc/miDNI-backend)
+- 🪪 **miDNI Verification POC** · [iOS app](https://github.com/artcc/miDNI-qr) · [Backend](https://github.com/artcc/miDNI-backend)\
   End-to-end proof of concept for scanning and verifying QR codes generated by Spain's official miDNI app. Built with SwiftUI and Node.js, featuring binary QR decoding, digital signature verification, and document data display.
 
 ### ☁️ SaaS
 
-- 🌐 [**FreeLingo**](https://github.com/artcc/freelingo) · [Web](https://www.arturocarreterocalvo.com/freelingo)
+- 🌐 [**FreeLingo**](https://github.com/artcc/freelingo) · [Web](https://www.arturocarreterocalvo.com/freelingo)\
   Open source web application for learning languages with AI. Works with local models via Ollama or cloud providers like OpenAI, Anthropic and DeepSeek. Evaluates your CEFR level, generates a personalized study plan and guides you through grammar, vocabulary, reading comprehension and writing lessons. Includes text chat with an AI tutor and real-time voice conversations with AI.
 
 ### 🤖 Telegram Bots
@@ -136,16 +131,16 @@ When I'm not coding, you'll find me underwater exploring the ocean depths 🌊
 
 ### 🌐 Web
 
-- 🖥️ [**Custom DeskHub**](https://www.arturocarreterocalvo.com/custom-deskhub/) · [GitHub](https://github.com/artcc/custom-deskhub)
+- 🖥️ [**Custom DeskHub**](https://www.arturocarreterocalvo.com/custom-deskhub/) · [GitHub](https://github.com/artcc/custom-deskhub)\
   Open-source, self-hosted web panel for DeskHub. Display custom text, GitHub contributions and weather, preview messages on an LED grid and manage the device's display modes on your private network.
 
-- 💶 [**Personal Finance**](https://www.arturocarreterocalvo.com/personal-finance/) · [GitHub](https://github.com/artcc/personal-finance)
+- 💶 [**Personal Finance**](https://www.arturocarreterocalvo.com/personal-finance/) · [GitHub](https://github.com/artcc/personal-finance)\
   Open-source, self-hosted monthly financial planner for income, commitments, accounts and investments. Plan your monthly finances and keep your data on your own server.
 
 ## Connect
 
-- [**GitHub**](https://github.com/artcc) - Check out my open source work
-- [**X**](https://x.com/_artcc_) - Let's connect!
+- [**GitHub**](https://github.com/artcc) — Check out my open source work
+- [**X**](https://x.com/_artcc_) — Let's connect!
 
 ## License
 
@@ -153,6 +148,4 @@ When I'm not coding, you'll find me underwater exploring the ocean depths 🌊
 
 ---
 
-<p align="left">
-  <sub>Arturo Carretero Calvo</sub>
-</p>
+*Arturo Carretero Calvo*
