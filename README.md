@@ -107,6 +107,9 @@ When I'm not coding, you'll find me underwater exploring the ocean depths 🌊
 - 🌐 [**FreeLingo**](https://github.com/artcc/freelingo) · [Web](https://www.arturocarreterocalvo.com/freelingo)\
   Open source web application for learning languages with AI. Works with local models via Ollama or cloud providers like OpenAI, Anthropic and DeepSeek. Evaluates your CEFR level, generates a personalized study plan and guides you through grammar, vocabulary, reading comprehension and writing lessons. Includes text chat with an AI tutor and real-time voice conversations with AI.
 
+- 💶 [**Personal Finance**](https://www.arturocarreterocalvo.com/personal-finance/) · [GitHub](https://github.com/artcc/personal-finance)\
+  Open-source, self-hosted monthly financial planner for income, commitments, accounts and investments. Plan your monthly finances and keep your data on your own server.
+
 ### 🤖 Telegram Bots
 
 - 📡 [**ServerWatch AI Bot**](https://github.com/artcc/serverwatch-ai-bot)  
@@ -131,9 +134,6 @@ When I'm not coding, you'll find me underwater exploring the ocean depths 🌊
 
 - 🖥️ [**Custom DeskHub**](https://www.arturocarreterocalvo.com/custom-deskhub/) · [GitHub](https://github.com/artcc/custom-deskhub)\
   Open-source, self-hosted web panel for DeskHub. Display custom text, GitHub contributions and weather, preview messages on an LED grid and manage the device's display modes on your private network.
-
-- 💶 [**Personal Finance**](https://www.arturocarreterocalvo.com/personal-finance/) · [GitHub](https://github.com/artcc/personal-finance)\
-  Open-source, self-hosted monthly financial planner for income, commitments, accounts and investments. Plan your monthly finances and keep your data on your own server.
 
 ## Connect
 
